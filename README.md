@@ -56,5 +56,3 @@ My First GUI/
 * Include more widgets like dropdowns or sliders.
 * Save the user’s input to a file.
 
-```
-
